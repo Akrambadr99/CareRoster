@@ -1,3 +1,34 @@
+# CareRoster
+
+Shift coverage with persistent queue context and credential revalidation.
+
+**React · TypeScript · Vite** · [Open the independent demo](https://akrambadr99.github.io/CareRoster/) · Sample data only
+
+![Keep the staffing queue in view, desktop](docs/frontend/1360.png)
+
+[Tablet capture](docs/frontend/820.png) · [Mobile capture](docs/frontend/390.png)
+
+## Keep the staffing queue in view
+
+Open Review shifts. Select a record and search for an impossible value. Clear the search and inspect the selection. Check credentials from the dashboard.
+
+## My earlier contribution
+
+I separated filtered matches from the complete shift queue and exposed approvals requiring another credential check. A search with no matches leaves the broader queue available. See 40893bd · 43d2696 in the repository history.
+
+## Interface improvements
+
+Shift review becomes the primary route. Credential checks and the ward roster are one action away. The diagram moves into a disclosure, giving daily tasks priority over implementation details.
+
+The dashboard uses shared page titles, statistics and cards backed by a read model. Native links and a disclosure preserve keyboard behavior. Two-column mobile statistics keep related totals together.
+Changed files: src/features/dashboard/DashboardPage.tsx, src/design-system.css, src/app/router.tsx.
+
+## Reproduce the browser checks
+
+Use the setup instructions below and run the development server at the repository root. Install Chromium with `npx playwright install chromium`. Run `node portfolio-check.cjs http://localhost:5173` with your development origin. The hosted build uses a separate Vite base path. The keyboard checks cover 390, 820 and 1360 px in Chromium. They do not certify screen reader support. Portfolio changes were developed with AI assistance.
+
+---
+
 <p align="center">
   <img src="docs/media/project-banner.svg" alt="CareRoster — Hospital staffing and ward operations" width="100%">
 </p>
