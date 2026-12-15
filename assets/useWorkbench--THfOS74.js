@@ -1,0 +1,1 @@
+import{D as e,O as t,t as n}from"./index-Ctyc2HhV.js";var r=t(e(),1);function i(){let e=(0,r.useContext)(n);if(!e)throw Error(`useWorkbench must be used inside WorkbenchProvider`);return e}export{i as t};
